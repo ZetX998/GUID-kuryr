@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://firestore.googleapis.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0B5FFF">
+<title>GUID Kurýr – komunitní příručka</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>GUID Kurýr</h1>
+  <span id="net" class="net" role="status"></span>
+</header>
+<main>
+  <div id="v-list">
+    <label class="search"><span class="sr">Hledat</span>
+      <input id="q" type="search" placeholder="Hledat: storno, hotovost, auto…" autocomplete="off"></label>
+    <a class="back btnlink" href="test.html">Testík: ověř si pravidla</a>
+    <a class="back btnlink" href="trenink.html">Trénink: vyzkoušej si aplikaci</a>
+    <ul id="grid" class="grid"></ul>
+    <p id="empty" hidden>Nic nenalezeno. Zkus jiné slovo nebo napiš námět dole.</p>
+    <section class="report">
+      <h2>Něco chybí nebo nesedí?</h2>
+      <form id="rf">
+        <input id="rn" maxlength="40" placeholder="Přezdívka (nepovinné, nepiš příjmení)">
+        <input id="rh" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <textarea id="rm" maxlength="800" required placeholder="Co chybí nebo je špatně?"></textarea>
+        <button>Odeslat námět</button>
+        <p id="rs" role="status"></p>
+      </form>
+    </section>
+  </div>
+  <article id="v-guide" hidden>
+    <button id="back" class="back">Zpět na přehled</button>
+    <h2 id="gt"></h2><div id="gb"></div>
+  </article>
+</main>
+<footer>
+  <p>Nezávislá komunitní příručka. Není oficiálním materiálem žádné firmy a nenahrazuje interní pravidla. Hodnoty a postupy se mohou měnit, vždy ověř u dispečinku nebo týmlídra.</p>
+  <p><a href="privacy.html">Ochrana údajů</a></p>
+</footer>
+<script src="guard.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

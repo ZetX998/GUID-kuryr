@@ -1,0 +1,31 @@
+
+const A=document.getElementById("app"),H=[];let cur="login",arg=null;
+const S={act:0,cash:10350,term:11020,tab:"plan",qt:"new",req:[],pl:"my",ask:{},open:{},st:0,spz:"",ph:1,done:{}};
+const E=(t,c,x,k)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;(k||[]).forEach(n=>n&&e.append(n));return e};
+const B=(x,f,c)=>{const b=E("button",c||"back",x);b.type="button";b.onclick=f;return b};
+const R=(x,f)=>{const b=E("button","row",x);b.type="button";b.onclick=f;return b};
+const K=(c,x)=>E("p","box "+c,x);
+const kc=n=>n.toString().replace(/\B(?=(\d{3})+(?!\d))/g," ")+" Kč";
+function nav(n,a){H.push([cur,arg]);cur=n;arg=a;draw()}
+function back(){const p=H.pop();if(p){cur=p[0];arg=p[1];draw()}}
+function bar(t,menu){const b=E("div","tb",null,[E("h2",null,t)]);if(H.length)b.prepend(B("Zpět",back));if(menu&&cur!=="home")b.append(B("Menu",()=>{H.length=0;cur="home";draw()}));return b}
+const ROUTES=[{no:"2041",st:"V průběhu",d:"Náskok 10 min",s:[["ZK-5101","Ukázková 12, Město A","15:00 až 16:00","15:05",0],["ZK-5102","Vzorová 7, Město B","15:02 až 17:00","15:20",0],["ZK-5103","Cvičná 21, Město D","16:00 až 17:00","17:10",1]]},{no:"2038",st:"Hotovo",d:"Zpoždění 31 min",s:[["ZK-4821","Modelová 5, Město E","08:00 až 09:00","08:48",0],["ZK-4823","Ukázková 40, Město G","11:00 až 12:00","12:31",1]]}];
+const PHOTOS=["Přední strana","Zepředu šikmo zprava","Pravý bok","Zezadu šikmo zprava","Zadní strana","Zezadu šikmo zleva","Levý bok","Zepředu šikmo zleva","Palubní deska","Interiér kabiny","Nákladový prostor","Povinná výbava"];
+const V={
+login:()=>[E("h2",null,"Přihlášení"),K("tip","Cvičná verze. Nic se neodesílá a údaje jsou vymyšlené."),E("p",null,"E-mail: ukazka@guid.cz"),B("Přihlásit se",()=>{cur="home";draw()})],
+home:()=>[E("h2",null,"ADMIN UKÁZKA"),E("p",null,S.act?"Rozvoz aktivní (číslo rozvozu 1000)":"Rozvoz neaktivní"),S.over?K("bad","Překročení limitu hotovosti. Na odevzdání máte 12 hodin. Stravenky odevzdej nejpozději den před blokací nebo v den blokace."):null,E("p",null,"Hotovost "+kc(S.cash)+", Terminál "+kc(S.term)),S.act?null:B("Začít rozvoz",()=>{S.spz="";S.ph=1;nav("r1")},"back go"),R("Úkoly",()=>nav("tasks")),R("Rychlé akce",()=>nav("quick")),R("Transakce",()=>nav("trans")),R("Plánování rozvozů",()=>nav("plan"))],
+tasks:()=>[bar("Úkoly",1),E("div","tb",null,[B("Naplánované",()=>{S.tab="plan";draw()},S.tab==="plan"?"back":"alt"),B("Archiv",()=>{S.tab="arch";draw()},S.tab==="arch"?"back":"alt")]),S.tab==="plan"?E("p",null,"Prozatím hotovo."):E("div",null,ROUTES.flatMap(r=>[R(r.no+" · "+r.st+" · "+r.d+(S.open[r.no]?" ▲":" ▼"),()=>{S.open[r.no]=!S.open[r.no];draw()}),...(S.open[r.no]?r.s.map(s=>R(s[0]+" · "+s[1]+" · "+s[2]+" · příjezd "+s[3]+(s[4]?" (pozdě)":""),()=>nav("order",[r,s]))):[])]))],
+order:()=>{const [r,s]=arg;return[bar("Drop "+s[0],1),E("p",null,s[1]),E("p",null,"Časové okno: "+s[2]),E("p",null,"Tašky: žlutá (suché) 4, modrá (chlazené) 2"),K("tip","Medvídek: zákazník má dítě, nejdřív telefon a až potom zvonek. Vejce: zboží v křehkém boxu. Mince: online spropitné."),K("tip","Zavolat zákazníkovi: ve cvičné verzi se nic nevolá."),B(["Odstartovat","Potvrdit příjezd","Příjezd potvrzen"][S.st],()=>{if(S.st<2){S.st++;draw()}},"back go"),r.st==="Hotovo"?B("Zapsat obaly",()=>nav("pack")):null]},
+pack:()=>[bar("Vratné obaly"),E("p",null,"Zapiš zpětně vratné obaly, které zákazník vrátil. Zálohy orientačně: láhev 3 Kč, přepravka 100 Kč, KEG 1 000 Kč."),B("Uložit",back)],
+trans:()=>[bar("Transakce",1),E("p",null,"Hotovost "+kc(S.cash)+" · Stravenky 1 080 Kč · Terminál "+kc(S.term)+" · Spropitné 0 Kč"),B("Přidat uzávěrku",()=>nav("close")),K("tip","Na konci směny: uzávěrka terminálu, pak focení auta.")],
+close:()=>[bar("Uzávěrka terminálu"),E("p",null,"Provést uzávěrku terminálu? Akci nelze vrátit zpět."),B("Ano",()=>{S.term=0;back()}),B("Ne",back,"alt")],
+quick:()=>[bar("Rychlé akce",1),E("div","tb",null,[B("Nový požadavek",()=>{S.qt="new";draw()},S.qt==="new"?"back":"alt"),B("Seznam",()=>{S.qt="list";draw()},S.qt==="list"?"back":"alt")]),...(S.qt==="new"?["Nehoda","Zapůjčení auta","Znovuotevření úkolu","Prodloužení rozvozu"].map(x=>R(x,()=>nav("todo",x))).concat([R("Ostatní",()=>nav("other"))]):[E("p",null,S.req.length?S.req.join(", "):"Zatím nic.")])],
+todo:()=>[bar(arg),K("tip","Tuto žádost doplníme.")],
+other:()=>{const s=E("select");["Vybrat","Nízká urgence","Střední urgence","Vysoká urgence"].forEach(o=>s.append(E("option",null,o)));const t=E("textarea");t.rows=4;t.placeholder="Popište váš požadavek";return[bar("Ostatní"),s,t,B("Odeslat",()=>{if(s.selectedIndex<1||!t.value.trim())return alert("Vyplň povinná pole.");S.req.unshift("Ostatní");S.qt="list";back()})]},
+plan:()=>[bar("Plánování rozvozů",1),E("div","tb",null,[B("Moje rozvozy",()=>{S.pl="my";draw()},S.pl==="my"?"back":"alt"),B("Dostupné",()=>{S.pl="av";draw()},S.pl==="av"?"back":"alt")]),K("tip","Barva ikonky: zelení plánují první, potom oranžoví, nakonec červení. Hlídej WhatsApp."),...(S.pl==="my"?[E("p",null,"čt 10.12. 07:00 až 00:00 · Zóna Praha"),E("p",null,"pá 11.12. 07:00 až 00:00 · vozidlo zatím nepřiřazeno")]:["čt 10.12. 05:20 až 22:00 · Zóna Praha","čt 10.12. 07:00 až 23:00 · Zóna Karlovy Vary"].map(x=>R(x+(S.ask[x]?" · žádost odeslána":" · Zažádat"),()=>{S.ask[x]=1;draw()})))],
+r1:()=>[bar("Začít rozvoz"),E("p",null,"Telefonní číslo firemního telefonu: +420 600 000 000"),B("Pokračovat",()=>nav("r2"))],
+r2:()=>[bar("SPZ vozidla"),...["1AB 1234","2CD 5678","3EF 9012"].map(x=>R((S.spz===x?"✓ ":"")+x,()=>{S.spz=x;draw()})),B("Pokračovat",()=>{if(S.spz)nav("r3")})],
+r3:()=>[bar("Vyfoť vozidlo"),E("h2",null,PHOTOS[S.ph-1]+" ("+S.ph+" / 12)"),K("tip","Ve cvičné verzi se nic nefotí. Klepnutím fotku jen označíš."),B(S.done[S.ph]?"Vyfoceno ✓":"Vyfotit",()=>{S.done[S.ph]=1;draw()},S.done[S.ph]?"back go":"alt"),B(S.ph<12?"Pokračovat":"Dokončit",()=>{if(!S.done[S.ph])return;if(S.ph<12){S.ph++;draw()}else{S.act=1;H.length=0;cur="home";draw()}})]
+};
+function draw(){A.textContent="";(V[cur]()||[]).forEach(n=>n&&A.append(n));scrollTo(0,0)}
+draw();

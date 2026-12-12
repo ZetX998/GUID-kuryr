@@ -1,0 +1,380 @@
+[
+ {
+  "id": "start",
+  "title": "Start směny",
+  "desc": "Přihlášení, auto, palubní deska",
+  "topics": [
+   {
+    "name": "Začít rozvoz",
+    "steps": [
+     {
+      "title": "Postup",
+      "text": "V menu klepni na zelené **Začít rozvoz**. Zadej telefonní číslo firemního telefonu, vyber SPZ svého auta ze seznamu a vyfoť auto z 12 pohledů.\nTIP Číslo firemního telefonu najdeš v kontaktech ve firemním telefonu.",
+      "images": []
+     }
+    ]
+   },
+   {
+    "name": "Palubní deska",
+    "steps": [
+     {
+      "title": "Před přihlášením",
+      "text": "Při přihlášení je nutné vyfotit palubní desku. Motor musí běžet s naběhlými systémy a všechny dveře musí být zavřené.\nHlídá se: svítící servisní klíč, kontrolka motoru, kontrolka oleje a informace o údržbě.\n!! Nestačí kontrolku jen vyfotit. Závadu je potřeba nahlásit Fleetu.",
+      "images": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "konec",
+  "title": "Konec směny",
+  "desc": "Uzávěrka a focení auta",
+  "topics": [
+   {
+    "name": "Postup",
+    "steps": [
+     {
+      "title": "Na konci směny",
+      "text": "1. V sekci **Transakce** proveď uzávěrku terminálu (akci nelze vrátit zpět).\n2. Ukonči rozvoz a vyfoť auto ze všech stran, stejně jako ráno. Telefon a SPZ už nezadáváš.",
+      "images": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "volat",
+  "title": "Komu kdy volat",
+  "desc": "Zákaznická linka, dispečink, teamleader, Fleet",
+  "topics": [
+   {
+    "name": "Přehled",
+    "steps": [
+     {
+      "title": "Zákaznická linka",
+      "text": "- Problém se zákazníkem, který neumíš vyřešit\n- Převod plateb, schválení online platby nebo QR kódu\n- Nerudný zákazník\n- Odepsání zboží až po odkliknutí zákazníka",
+      "images": []
+     },
+     {
+      "title": "Dispečink",
+      "text": "- Problémy v terénu\n- Problém s autem: nejede, nestartuje, nehoda, píchlé kolo, zapadl jsem",
+      "images": []
+     },
+     {
+      "title": "Teamleader",
+      "text": "- Stížnosti\n- Korekce\n- Otázky k pravidlům",
+      "images": []
+     },
+     {
+      "title": "Fleet",
+      "text": "- Kontrola auta\n- Zapsání poškození\n- Kontrolky na palubní desce",
+      "images": []
+     },
+     {
+      "title": "Tísňová linka 112",
+      "text": "Při zranění nebo ohrožení volej vždy nejdřív 112.",
+      "images": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "plan",
+  "title": "Plánování směn",
+  "desc": "Pořadí, WhatsApp, rušení směn",
+  "topics": [
+   {
+    "name": "Kdo plánuje první",
+    "steps": [
+     {
+      "title": "Barvy a termíny",
+      "text": "Směny si plánují nejdřív zelení, potom oranžoví a nakonec červení (barva ikonky v menu).\nCca 14. dne v měsíci napíšou do WhatsApp skupiny termíny. Obvykle:\n- 15. o půlnoci zelení\n- 16. o půlnoci oranžoví\n- 17. o půlnoci červení\n!! Vždy hlídej WhatsApp skupinu, termíny se mohou změnit.",
+      "images": []
+     }
+    ]
+   },
+   {
+    "name": "Rušení a výměny",
+    "steps": [
+     {
+      "title": "Pravidla",
+      "text": "- Zrušit můžeš maximálně 4 směny v měsíci, vyměnit kolik chceš.\n- Bez udání důvodu nejpozději 5 dní před začátkem směny.\n- Méně než 5 dní: najdi za sebe náhradu, nebo pošli propustku za den, kdy jsi chyběl.\nTIP Hodnoty se mohou měnit, ověř je u teamleadera.",
+      "images": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "piktogramy",
+  "title": "Piktogramy v zakázce",
+  "desc": "Co znamenají ikonky",
+  "topics": [
+   {
+    "name": "Význam ikonek",
+    "steps": [
+     {
+      "title": "Zakázka",
+      "text": "- **18+**: nákup obsahuje tabákové nebo alkoholické výrobky\n- **Klub pro rodiče**: rodiče s dětmi do 10 let\n- **Plná péče**: nákup pro seniory a držitele ZTP\n- **Občanský průkaz**: ověř datum narození objednatele\n- **Sodastream**: výměna prázdné bombičky za plnou\n- **Jahody a květiny**: jsou mimo chlazený termobox (TB je chlazené)\n- **Nový zákazník**: objednává poprvé\n- **Vejce**: jsou v termoboxu určeném na vejce\n- **Léky**: samostatná taška, kterou nesmíš otevřít, a k lékům nepodáváš žádné informace\n- **Medvídek**: zákazník má dítě. Vždy nejdřív zavolej na telefon a až potom zvoň.\n- **Vejce**: zákazník má zboží v křehkém (žlutém) boxu\n- **Mince**: zákazník dal online spropitné",
+      "images": []
+     },
+     {
+      "title": "V aplikaci",
+      "text": "- **Navigace podle souřadnic**: vždy zapni Vynutit souřadnice\n- **Náhrada**: zákazníka vždy informuj. Při nesouhlasu zboží odepiš a vrať na sklad.",
+      "images": []
+     }
+    ]
+   },
+   {
+    "name": "Barvy tašek",
+    "steps": [
+     {
+      "title": "Pod adresou",
+      "text": "- **Žlutá**: suché zboží\n- **Modrá**: chlazené zboží\n- **Fialová** (vločka): mražené zboží",
+      "images": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "desatero",
+  "title": "Desatero kurýra",
+  "desc": "Pravidla u zákazníka",
+  "topics": [
+   {
+    "name": "Deset pravidel",
+    "steps": [
+     {
+      "title": "Chování a postup",
+      "text": "1. Jsem slušný a ohleduplný řidič.\n2. Jsem vždy milý a ochotný.\n3. Řídím se poznámkou k zakázce.\n4. Pozdravím a zeptám se, kam složit nákup.\n5. Zkontroluji počet tašek a zeptám se na vratné obaly a papírové tašky.\n6. Požádám o zaplacení a poděkuji za spropitné.\n7. Při nerudném zákazníkovi zachovám klid a odkážu ho na zákaznickou linku.\n8. Přijedu-li později, omluvím se. Dříve: v aplikaci ověřím, zda si zákazník přeje dřívější doručení.\n9. Při vadě nebo chybějícím zboží informuji o náhradě nebo odečtení, případně odkážu na zákaznickou linku.\n10. U nákupu s ikonou 18+ a občanky vždy požádám o doklad. Neodpovídá-li věk nebo jméno, tabákové výrobky odeberu, i když je zákazník starší 18 let.",
+      "images": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cokdyz",
+  "title": "Co když",
+  "desc": "Situace na cestě a u zákazníka",
+  "topics": [
+   {
+    "name": "Na silnici",
+    "steps": [
+     {
+      "title": "Nehoda",
+      "text": "Zajisti bezpečí: výstražný trojúhelník a reflexní vesta. Při zranění volej 112. Pak nahlas dispečinku a Fleetu (zapsání poškození) a v Rychlých akcích zvol Nehoda.",
+      "images": []
+     },
+     {
+      "title": "Auto nejede, píchlá guma, zapadl jsem",
+      "text": "Volej dispečink.",
+      "images": []
+     },
+     {
+      "title": "Kontrolka na palubní desce",
+      "text": "Vyfoť ji a nahlas Fleetu.",
+      "images": []
+     }
+    ]
+   },
+   {
+    "name": "U zákazníka",
+    "steps": [
+     {
+      "title": "Zákazník nezvedá",
+      "text": "Postup storna najdeš v sekci Storno.",
+      "images": []
+     },
+     {
+      "title": "Nerudný zákazník",
+      "text": "Zachovej klid a odkaž ho na zákaznickou linku.",
+      "images": []
+     },
+     {
+      "title": "Platba nesedí (online, QR)",
+      "text": "Volej zákaznickou linku.",
+      "images": []
+     },
+     {
+      "title": "Chybí nebo je vadné zboží",
+      "text": "Informuj o náhradě nebo odečtení. Odepsání zboží až po odkliknutí zákazníka, případně zákaznická linka.",
+      "images": []
+     },
+     {
+      "title": "Stížnost nebo otázka k pravidlům",
+      "text": "Teamleader.",
+      "images": []
+     }
+    ]
+   },
+   {
+    "name": "Auto a palivo",
+    "steps": [
+     {
+      "title": "Tankování",
+      "text": "Tankuj jen na čerpací stanici určené pro tvou lokalitu a s firemní palivovou kartou. Vždy klasická nafta (diesel).\n- Auto vrať natankované a uklizené.\n!! Tankování jinde nebo nenatankované auto může být postihováno. Nevíš-li kde, zeptej se dispečinku.",
+      "images": []
+     },
+     {
+      "title": "Škoda a ztráta výbavy",
+      "text": "Poškození auta, ztrátu klíče nebo povinné výbavy nahlas hned (Fleet). Nenahlášení škody bývá postihováno nejpřísněji.",
+      "images": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "storno",
+  "title": "Storno u zákazníka",
+  "desc": "Co udělat, než stornuješ",
+  "topics": [
+   {
+    "name": "Postup",
+    "steps": [
+     {
+      "title": "Než stornuješ",
+      "text": "1. Zavolej zákazníkovi aspoň dvakrát v jeho okně, nech vyzvánět aspoň 30 s, mezi hovory pauza 2 min.\n2. Pokud nezvedá, přijeď, potvrď příjezd a zazvoň.\n3. Pokud nikdo neotevře, storno proveď.",
+      "images": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hotovost",
+  "title": "Hotovost",
+  "desc": "Limity hotovosti",
+  "topics": [
+   {
+    "name": "Pravidla",
+    "steps": [
+     {
+      "title": "Limity",
+      "text": "- Od 10 000 Kč v hotovosti máš 12 hodin na vložení do bankomatu, jinak hrozí blokace.\n- Od 100 Kč máš 7 dní na snížení hotovosti.\n!! Hodnoty se mohou měnit, ověř je u kompetentní osoby.",
+      "images": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "box",
+  "title": "Box: převzetí a vrácení",
+  "desc": "Klíče, terminál a telefon",
+  "topics": [
+   {
+    "name": "Ráno",
+    "steps": [
+     {
+      "title": "Převzetí HW",
+      "text": "1. Jdi na malé parkoviště k boxu.\n2. Zadej své telefonní číslo.\n3. Zadej SMS kód (doručení může trvat až minutu, lze poslat znovu).\n4. Otevře se schránka s klíčem od auta, terminálem a telefonem.\n5. Zkontroluj, že vše funguje.\n!! Cokoli nefunguje nebo je problém s boxem: volej dispečink.",
+      "images": []
+     }
+    ]
+   },
+   {
+    "name": "Vrácení",
+    "steps": [
+     {
+      "title": "Vrátit / nahlásit závadu",
+      "text": "Auto vrať uklizené a natankované. Na boxu zvol **Nahlásit závadu / Vrátit**.\n1. Naskenuj QR kódy na klíčích, telefonu a terminálu (položky k vrácení 0/3).\n2. Otevře se schránka, vlož vše dovnitř.\n3. Nejde-li naskenovat vše, vyber důvod.\n4. Svítí-li kontrolka motoru nebo je závada na autě, přidej závadu a popiš ji.\nTIP Telefon dej do nabíječky a terminál do napájení.",
+      "images": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "stravenky",
+  "title": "Stravenky",
+  "desc": "Co přijímáme a co ne",
+  "topics": [
+   {
+    "name": "Přijímáme",
+    "steps": [
+     {
+      "title": "Ročník 2025/26 a 2026",
+      "text": "- Pluxee: Gastro, Dárek, Asistence\n- Edenred: Ticket Restaurant\n- UP: Chèque Déjeuner Stravenky\nNa stravenky se nevrací hotovost. Limit není, hlídej jen včasné odevzdání.\n!! Stravenky 2026 platí do 31. 12. 2026. Pravidla pro 2027 ověř u teamleadera.\n!! Od chvíle, kdy máš ve stravenkách 100 Kč a více, je máš týden na odevzdání. Odevzdej je nejpozději den před blokací nebo v den blokace (termín je v červeném okně v menu).",
+      "images": []
+     }
+    ]
+   },
+   {
+    "name": "Nepřijímáme",
+    "steps": [
+     {
+      "title": "Nikdy nebrat",
+      "text": "- Pluxee: Flexi\n- Edenred: Multi, Compliments, Service\n- UP: Unišek+, Unišek+ FKSP, Cadhoc\nXX Starší ročníky (2025 a dřívější) už nebereme.",
+      "images": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "obaly",
+  "title": "Vratné obaly",
+  "desc": "Co bereme zpět",
+  "topics": [
+   {
+    "name": "Pravidla",
+    "steps": [
+     {
+      "title": "Lahve",
+      "text": "Lahve vybírej podle typu a tvaru, etiketa jen pomáhá. Univerzální lahve bez etikety (stejné u více pivovarů) se berou.",
+      "images": []
+     },
+     {
+      "title": "Přepravky",
+      "text": "U přepravek rozhoduje značka na ní. Značku, kterou neznáš ze seznamu, nebereme. Černá jednotná přepravka bez značky se bere jen na přesně 20 kusů.",
+      "images": []
+     },
+     {
+      "title": "Zálohy orientačně",
+      "text": "- Běžná láhev 3 Kč, některé 2, 4, 5 nebo 7 Kč\n- Přepravka obvykle 100 Kč, vybrané 50, 80 nebo 150 Kč\n- KEG 1 000 Kč\n- Sodastream: výměna kus za kus\nTIP Přesné částky vždy zkontroluj v seznamu obalů v aplikaci.",
+      "images": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pozor",
+  "title": "Na co si dát pozor",
+  "desc": "Co se postihuje",
+  "topics": [
+   {
+    "name": "Přehled",
+    "steps": [
+     {
+      "title": "Pravidla a postihy",
+      "text": "Porušení těchto pravidel může být postihováno podle tvé smlouvy:\n- zrušení směny méně než 5 dní předem a více než 4 zrušení v měsíci\n- pozdní příchod nebo nedostavení se\n- špatná nakládka nebo porušení teplotního řetězce\n- neodevzdané inkaso a stravenky\n- ztráta klíče nebo výbavy, nenahlášená škoda\n- neúplné focení auta\n- tankování mimo určené stanice\n- vydání zboží 18+ bez kontroly dokladu\nTIP Konkrétní částky najdeš ve své smlouvě. Zde je z právních důvodů neuvádíme.",
+      "images": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vkladomaty",
+  "title": "Vkladomaty",
+  "desc": "Kde vkládat hotovost",
+  "topics": [
+   {
+    "name": "Jak najít vkladomat",
+    "steps": [
+     {
+      "title": "Postup",
+      "text": "1. Otevři vyhledávač poboček a bankomatů na webu nebo v aplikaci své banky (Česká spořitelna, ČSOB).\n2. Zapni filtr **vkladový bankomat** (vkladomat).\n3. Vyber nejbližší a zkontroluj otevírací dobu. Bankomat bývá v hale pobočky nebo v nákupním centru s omezenou provozní dobou.\n4. S vkladovou kartou vkládej hotovost jen do vkladového bankomatu.\nTIP Seznam adres s sebou nenos, mění se. Spoléhej na oficiální vyhledávač banky.",
+      "images": []
+     }
+    ]
+   }
+  ]
+ }
+]
